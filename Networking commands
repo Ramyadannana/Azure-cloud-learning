@@ -1,0 +1,15 @@
+ip addr
+ip link--displays network interface status
+hostname -i
+ping
+ip route
+nmcli
+nslookup
+ss -tulnp--displays listening ports and network connections
+traceroute--it shows the network path
+curl--- tests URL connectivity and retrives data
+ex: curl -i https://google.com
+ip neigh
+cat /etc/resolv.conf
+ethtool--Display network interface details
+hostname
