@@ -1,0 +1,16 @@
+az login
+az version
+az account show
+az account list    ---List of subscriptions
+az account set --subscription "SUBSCRIPTION_ID"     ---set subscription
+az group list -o table    --Display all resource groups
+az group create --name My ResourceGroup --location eastus   ---create resource group
+az group show --name MyResourceGroup   --Display resource group details
+az group delete --name MyResourceGroup   ---Display resource group and its resources
+az vm list -o table  ---it will display the available virtual machines
+az vm show --resource--group MyResourceGroup --nameMyVM   ---it will Display the vm configuration details
+az vm start --resource-group MyResourceGroup --nameMyVM    ---It will display the start a virtual machine
+az vm stop --resource-group MyResourceGroup --nameMyVM     ---it will display the stop a VM
+az vm restart --resource-group MyResourceGroup --nameMyVM   --IT WILL Display restart vm
+az storage account list -o table
+az vm get-instance-view --resource-group MyGroup MyResourceGroup --name MyVM -o table   ---it will display vm runtime status
