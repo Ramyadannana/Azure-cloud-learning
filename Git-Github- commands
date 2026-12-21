@@ -1,0 +1,15 @@
+git --version
+git config --global user.name "Your Name"
+git config --global user.email "your-email"
+
+
+git int
+git status
+git add
+git commit -m "Initial commit"
+git log
+git branch
+git checkout
+git clone
+git pull
+git push
