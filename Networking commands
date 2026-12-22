@@ -13,3 +13,4 @@ ip neigh
 cat /etc/resolv.conf
 ethtool--Display network interface details
 hostname
+get mac
