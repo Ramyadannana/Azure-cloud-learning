@@ -15,3 +15,4 @@ az vm restart --resource-group MyResourceGroup --nameMyVM   --IT WILL Display re
 az storage account list -o table
 az vm get-instance-view --resource-group MyGroup MyResourceGroup --name MyVM -o table   ---it will display vm runtime status
 az logout
+az help
