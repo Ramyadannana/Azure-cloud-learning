@@ -13,3 +13,4 @@ git checkout
 git clone
 git pull
 git push
+git show
