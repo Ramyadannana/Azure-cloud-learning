@@ -1,4 +1,6 @@
 My name is Ramya
 i love mohan
+<<<<<<< HEAD
 iam learning git and git hub
+i love my self
 
