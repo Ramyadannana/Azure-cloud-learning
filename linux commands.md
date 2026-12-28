@@ -12,3 +12,5 @@ rmdir --remove empty directory
 
 touch --create empty file
 
+systemctl--manage  services
+
